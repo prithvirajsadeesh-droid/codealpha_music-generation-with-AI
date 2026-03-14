@@ -1,0 +1,6 @@
+tensorflow
+music21
+numpy
+matplotlib
+pretty_midi
+pickle-mixin

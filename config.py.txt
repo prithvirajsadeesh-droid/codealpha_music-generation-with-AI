@@ -1,0 +1,6 @@
+SEQUENCE_LENGTH = 100
+BATCH_SIZE = 64
+EPOCHS = 50
+MODEL_PATH = "model/music_model.h5"
+NOTES_PATH = "model/notes.pkl"
+OUTPUT_PATH = "output/generated_music.mid"
